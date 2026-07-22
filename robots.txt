@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reference-3x6afp.shadowdiary.com/sitemap.xml
